@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/move-zeroes.png)
+![Accepted submission]![alt text](images/image-4.png)
 
 ## 1. Problem in My Own Words
 

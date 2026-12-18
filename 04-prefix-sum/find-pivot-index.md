@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/find-pivot-index.png)
+![Accepted submission]![alt text](images/image.png)
 
 ## 1. Problem in My Own Words
 

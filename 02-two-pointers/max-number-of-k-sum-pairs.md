@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/max-number-of-k-sum-pairs.png)
+![Accepted submission]![alt text](images/image-3.png)
 
 ## 1. Problem in My Own Words
 

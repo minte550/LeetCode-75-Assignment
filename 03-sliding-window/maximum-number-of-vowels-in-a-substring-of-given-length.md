@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/maximum-number-of-vowels-in-a-substring-of-given-length.png)
+![Accepted submission]![alt text](images/image-3.png)
 
 ## 1. Problem in My Own Words
 

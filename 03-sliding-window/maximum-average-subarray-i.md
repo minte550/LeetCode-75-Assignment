@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/maximum-average-subarray-i.png)
+![Accepted submission]![alt text](images/image-2.png)
 
 ## 1. Problem in My Own Words
 

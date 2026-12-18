@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/reverse-vowels-of-a-string.png)
+![Accepted submission]![alt text](images/image-6.png)
 
 ## 1. Problem in My Own Words
 

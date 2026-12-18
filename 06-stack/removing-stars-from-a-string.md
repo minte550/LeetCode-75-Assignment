@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/removing-stars-from-a-string.png)
+![Accepted submission]![alt text](images/image-2.png)
 
 ## 1. Problem in My Own Words
 

@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/longest-subarray-of-1s-after-deleting-one-element.png)
+![Accepted submission]![alt text](images/image.png)
 
 ## 1. Problem in My Own Words
 

@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/product-of-array-except-self.png)
+![Accepted submission]![alt text](images/image-5.png)
 
 ## 1. Problem in My Own Words
 

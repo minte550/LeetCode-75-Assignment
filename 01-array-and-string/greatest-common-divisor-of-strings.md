@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/greatest-common-divisor-of-strings.png)
+![Accepted submission]![alt text](images/image-1.png)
 
 ## 1. Problem in My Own Words
 
