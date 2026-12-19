@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/odd-even-linked-list.png)
+![Accepted submission](images/image-2.png)
 
 ## 1. Problem in My Own Words
 

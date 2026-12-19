@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission]![alt text](image-3.png)
+![Accepted submission]![alt text](images/image-3.png)
 
 ## 1. Problem in My Own Words
 

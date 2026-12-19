@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/dota2-senate.png)
+![Accepted submission](images/image-1.png)
 
 ## 1. Problem in My Own Words
 

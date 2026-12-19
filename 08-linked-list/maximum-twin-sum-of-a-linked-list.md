@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/maximum-twin-sum-of-a-linked-list.png)
+![Accepted submission](images/image.png)
 
 ## 1. Problem in My Own Words
 
