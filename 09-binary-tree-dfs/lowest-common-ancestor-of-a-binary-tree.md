@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/lowest-common-ancestor-of-a-binary-tree.png)
+![Accepted submission]![alt text](images/image-3.png)
 
 ## 1. Problem in My Own Words
 

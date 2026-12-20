@@ -7,7 +7,7 @@
 
 ## Proof
 
-![Accepted submission](images/path-sum-iii.png)
+![Accepted submission]![alt text](images/image-5.png)
 
 ## 1. Problem in My Own Words
 
